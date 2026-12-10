@@ -1,20 +1,20 @@
 {
-  "name": "strip_python3",
-  "package": "strip_python3",
-  "version": "1.0.0",
-  "title": "مكتبة strip_python3 للغة APL",
-  "description": "مكتبة strip_python3 للغة APL. كلمات عربية للغة APL تلف حزمة strip_python3.",
-  "entry": "strip_python3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "strip_python3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "strip_python3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-strip_python3"
+ "name": "strip_python3",
+ "package": "strip_python3",
+ "version": "1.0.0",
+ "title": "مكتبة strip_python3 للغة APL",
+ "description": "إزالة تلميحات الأنواع من الشيفرة بأسماء عربية: الشجرة والتعليقات.",
+ "entry": "strip_python3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "strip_python3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "strip_python3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-strip_python3"
 }
